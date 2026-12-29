@@ -18,10 +18,10 @@ O Afiou deixa o cliente marcar sozinho por um link e coloca agenda, clientes e f
 
 <table>
   <tr>
-    <td><img src="imagens/agendamento.png" alt="Página em que o cliente escolhe serviço, barbeiro e horário"></td>
-    <td><img src="imagens/inicio.png" alt="Início do painel, com faturamento do dia e próximo cliente"></td>
-    <td><img src="imagens/agenda.png" alt="Agenda do dia com dois barbeiros lado a lado"></td>
-    <td><img src="imagens/configuracao.png" alt="Configuração guiada dos serviços e preços"></td>
+    <td width="25%"><img src="imagens/agendamento.png" alt="Página em que o cliente escolhe serviço, barbeiro e horário"></td>
+    <td width="25%"><img src="imagens/inicio.png" alt="Início do painel, com faturamento do dia e próximo cliente"></td>
+    <td width="25%"><img src="imagens/agenda.png" alt="Agenda do dia com dois barbeiros lado a lado"></td>
+    <td width="25%"><img src="imagens/configuracao.png" alt="Configuração guiada dos serviços e preços"></td>
   </tr>
   <tr>
     <td align="center">Agendamento do cliente</td>
